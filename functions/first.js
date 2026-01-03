@@ -42,10 +42,12 @@ async function getFirstRepresentativePoints(data){
         console.log("candleData.length is here - ", candleData.length);
         
         if (candleData.length > 0) {
-            const openTimeOfFirstObj = parseCandle(candleData[10]);
+            const openTimeOfFirstObj = parseCandle(candleData[50]);
             console.log(JSON.stringify(openTimeOfFirstObj, null, 2));
+            return openTimeOfFirstObj
         } else {
             console.log("No candle data available");
+            return {}
         }
 
     } catch (error) {
